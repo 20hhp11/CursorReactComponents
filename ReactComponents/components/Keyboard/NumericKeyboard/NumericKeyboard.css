@@ -1,0 +1,19 @@
+.numeric-keyboard .hg-button {
+  min-width: 120px;
+  max-width: 120px;
+  height: 48px;
+  margin: 4px;
+  border-radius: 4px;
+  font-size: 1.18rem;
+  font-weight: 400;
+  font-size: 28px;
+  color: rgb(40, 71, 52);
+}
+
+.numeric-keyboard .apply-key {
+  background: rgb(71, 112, 31);
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  min-width: 380px;
+  max-width: 380px;
+}

@@ -1,0 +1,44 @@
+.alpha-numeric-keyboard .hg-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  width: 74px;
+  max-width: 74px;
+  height: 50px;
+  font-size: 28px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  color: rgb(40, 71, 52);
+  margin: 4px;
+}
+
+.alpha-numeric-keyboard .apply-key {
+  background: rgb(71, 112, 31);
+  color: rgb(255, 255, 255);
+  font-weight: bold;
+  min-width: 200px;
+  max-width: 240px;
+}
+
+.alpha-numeric-keyboard .back-key {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-color: rgba(71, 112, 31, 0.2);
+  color: rgb(40, 71, 52);
+  font-weight: bold;
+  min-width: 200px;
+  max-width: 240px;
+}
+
+.alpha-numeric-keyboard .space-key {
+  min-width: 440px;
+}
+
+.alpha-numeric-keyboard .shift-key {
+  background: rgb(175, 158, 131);
+}
